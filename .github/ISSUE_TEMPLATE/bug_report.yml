@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a defect, math mismatch, or UI/UX issue
+title: "[Bug] "
+labels: ["type:bug"]
+body:
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - P0 - Blocker (crash, wrong math, app unusable)
+        - P1 - Major (broken mobile layout, confusing error, chart overlap)
+        - P2 - Minor (alignment tweak, typo, spacing)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - UI/UX
+        - Frontend
+        - Backend
+        - Finance Logic
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Live Vercel URL / Localhost, Desktop Chrome / Mobile Safari

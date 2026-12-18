@@ -1,0 +1,32 @@
+[project]
+name = "meridian-backend"
+version = "0.1.0"
+description = "FastAPI backend and pure-Python financial analytics engine for Meridian."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.34.0",
+  "pandas>=2.2.0",
+  "numpy>=2.1.0",
+  "yfinance>=0.2.54",
+  "sqlalchemy>=2.0.36",
+  "psycopg[binary]>=3.2.0",
+  "pydantic-settings>=2.7.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+  "httpx>=0.28.0",
+  "ruff>=0.9.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

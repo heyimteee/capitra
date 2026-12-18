@@ -1,0 +1,38 @@
+name: Repetitive Coding Task
+description: Small, template-guided coding task following an existing Example #1
+title: "[Task] "
+labels: ["type:repetitive-coding"]
+body:
+  - type: input
+    id: reference
+    attributes:
+      label: Reference Example (#1)
+      description: Link to the existing file, function, or PR to mirror.
+      placeholder: backend/app/finance/tracking.py or #15
+    validations:
+      required: true
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Task Checklist
+      value: |
+        - [ ] Create feature branch from `main`
+        - [ ] Follow the pattern in Reference Example #1
+        - [ ] Run local tests / build
+        - [ ] Open PR with `Closes #<issue>`
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+    validations:
+      required: true
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated Effort
+      options:
+        - 15-30 min
+        - 30-60 min
+        - 1-2 hours
