@@ -1,1 +1,1 @@
-"""Meridian backend application package."""
+"""Capitra backend application package."""

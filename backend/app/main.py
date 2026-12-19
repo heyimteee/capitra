@@ -10,7 +10,7 @@ from app.core.config import settings
 def create_app() -> FastAPI:
     """Construct and configure the FastAPI application instance."""
     application = FastAPI(
-        title="Meridian API",
+        title="Capitra API",
         description="Equity portfolio tracking, return calculation, risk analysis, and simulation.",
         version="0.1.0",
     )

@@ -80,7 +80,7 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4">
           <div className="flex items-baseline gap-2.5">
             <span className="text-base font-semibold tracking-tight text-slate-900">
-              Meridian
+              Capitra
             </span>
             <span className="text-xs text-slate-500">Portfolio Analytics</span>
           </div>

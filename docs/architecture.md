@@ -2,7 +2,7 @@
 
 ## Overview
 
-Meridian uses a decoupled client-server architecture designed for zero-cost hosting, fast analytical computation, and clean separation of concerns between UI presentation, HTTP/DB orchestration, and financial math.
+Capitra uses a decoupled client-server architecture designed for zero-cost hosting, fast analytical computation, and clean separation of concerns between UI presentation, HTTP/DB orchestration, and financial math.
 
 ```mermaid
 flowchart LR

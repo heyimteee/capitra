@@ -1,6 +1,6 @@
 # Financial Specification & Formula Reference
 
-> **Status:** Draft Template — Finalize in Phase 0 after resolving the target market decision issue.
+> **Status:** Market & Currency Locked (IDX / IDR) — Finalize risk thresholds and Golden Dataset in Phase 0.
 
 This document is the canonical source of truth for all calculations in `backend/app/finance/`. Every formula, assumption, and edge case implemented in code and verified in tests must match this specification.
 
@@ -8,11 +8,11 @@ This document is the canonical source of truth for all calculations in `backend/
 
 ## 1. General Assumptions
 
-* **Target Market:** `[TBD — IDX (.JK) vs. US]`
-* **Base Currency:** `[TBD — IDR vs. USD]`
-* **Market Benchmark Ticker:** `[TBD — ^JKSE vs. ^GSPC]`
+* **Target Market:** `Indonesia Stock Exchange (IDX / .JK tickers)`
+* **Base Currency:** `Indonesian Rupiah (IDR / Rp)`
+* **Market Benchmark Ticker:** `^JKSE (IHSG — IDX Composite)`
 * **Trading Days per Year:** `252`
-* **Risk-Free Rate (Annualized):** `[TBD — e.g., 0.06]`
+* **Risk-Free Rate (Annualized):** `6.0% (0.06 — BI Rate default)`
 * **Sample Statistics:** Use sample standard deviation and sample covariance (`ddof = 1`).
 * **Date Alignment:**
   * Historical portfolio series forward-fill missing individual stock prices on valid market trading days.
