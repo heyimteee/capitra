@@ -1,6 +1,6 @@
-# Meridian Project Guidelines
+# Capitra Project Guidelines
 
-Project-specific rules for AI assistants working inside the `meridian` repository.
+Project-specific rules for AI assistants working inside the `capitra` repository.
 
 ## Architecture Boundaries
 

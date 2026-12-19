@@ -1,1 +1,1 @@
-"""Test suite for Meridian backend."""
+"""Test suite for Capitra backend."""

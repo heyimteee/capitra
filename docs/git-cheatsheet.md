@@ -1,12 +1,12 @@
 # Git & GitHub Pull Request Cheatsheet
 
-A 1-page reference for contributing to Meridian safely.
+A 1-page reference for contributing to Capitra safely.
 
 ## One-Time Setup
 
 ```bash
-git clone https://github.com/<owner>/meridian.git
-cd meridian
+git clone https://github.com/heyimteee/capitra.git
+cd capitra
 git config user.name "Your Name"
 git config user.email "you@example.com"
 ```

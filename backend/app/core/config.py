@@ -4,7 +4,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Typed runtime configuration for the Meridian API."""
+    """Typed runtime configuration for the Capitra API."""
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 

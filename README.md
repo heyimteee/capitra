@@ -1,12 +1,10 @@
-# Meridian
+# Capitra
 
 **Equity Portfolio Analytics & Simulation Platform**
 
-> *Note: **Meridian** is a working codename. Final product naming is tracked in Phase 0.*
->
-> **Status:** In Active Development — Pre-Release
+> **Status:** In Active Development — Pre-Release (Target Market: IDX / IDR)
 
-Meridian is a decoupled web application for tracking equity holdings, measuring historical portfolio performance, quantifying risk metrics, visualizing asset allocation, and simulating portfolio strategies. It separates a responsive React TypeScript client from a FastAPI REST API and a pure-Python financial analytics engine.
+Capitra is a decoupled web application focused on Indonesian equities (IDX / `.JK`, IDR, `^JKSE` IHSG benchmark) for tracking holdings, measuring historical portfolio performance, quantifying risk metrics, visualizing asset allocation, and simulating portfolio strategies. It separates a responsive React TypeScript client from a FastAPI REST API and a pure-Python financial analytics engine.
 
 ---
 
@@ -50,7 +48,7 @@ flowchart LR
 | **Backend** | Python 3.12+, FastAPI, Pydantic v2, SQLAlchemy 2.0, Uvicorn | REST API, validation, persistence |
 | **Analytics Engine** | `pandas`, `numpy` | Pure-Python financial calculations (`app/finance/`) |
 | **Database** | PostgreSQL (Neon) | Curated ticker metadata, EOD price cache, portfolios, holdings |
-| **Market Data** | `yfinance` | Historical end-of-day equity and benchmark pricing |
+| **Market Data** | `yfinance` | Historical end-of-day IDX (`.JK`) and `^JKSE` benchmark pricing |
 | **Hosting & CI** | Vercel, Render / Koyeb, GitHub Actions, `uv`, Ruff, Pytest | Continuous integration, zero-cost deployment |
 
 ---
@@ -58,7 +56,7 @@ flowchart LR
 ## Repository Structure
 
 ```text
-meridian/
+capitra/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/        # Bug, feature, and repetitive task issue forms
 │   ├── workflows/ci.yml       # Backend (ruff + pytest) & Frontend (tsc + vite build) CI
@@ -150,7 +148,7 @@ The development server runs at `http://localhost:5173`.
 
 | Variable | Default | Description |
 | :--- | :--- | :--- |
-| `VITE_API_BASE_URL` | `http://localhost:8000` | Base URL for the Meridian FastAPI backend |
+| `VITE_API_BASE_URL` | `http://localhost:8000` | Base URL for the Capitra FastAPI backend |
 
 ---
 

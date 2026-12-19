@@ -1,25 +1,25 @@
 {
-  "_comment": "Example schema only. Curated ticker list is finalized after the Phase 0 market decision issue.",
+  "_comment": "IDX example schema template. Curated 25-30 IDX tickers are populated in Sprint 0.",
   "stocks": [
     {
-      "ticker": "EXAMPLE1",
-      "name": "Example Bank Corp",
+      "ticker": "BBCA.JK",
+      "name": "Bank Central Asia Tbk",
       "sector": "Financials",
-      "currency": "TBD",
+      "currency": "IDR",
       "is_benchmark": false
     },
     {
-      "ticker": "EXAMPLE2",
-      "name": "Example Telecom Ltd",
+      "ticker": "TLKM.JK",
+      "name": "Telkom Indonesia (Persero) Tbk",
       "sector": "Communication Services",
-      "currency": "TBD",
+      "currency": "IDR",
       "is_benchmark": false
     },
     {
-      "ticker": "^BENCH",
-      "name": "Market Benchmark Index",
+      "ticker": "^JKSE",
+      "name": "IDX Composite (IHSG)",
       "sector": "Benchmark",
-      "currency": "TBD",
+      "currency": "IDR",
       "is_benchmark": true
     }
   ]

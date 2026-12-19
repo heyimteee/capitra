@@ -1,6 +1,6 @@
-# Contributing to Meridian
+# Contributing to Capitra
 
-Thank you for contributing to Meridian. We follow a structured issue-driven Pull Request workflow so every change is traceable, reviewed, and tested.
+Thank you for contributing to Capitra. We follow a structured issue-driven Pull Request workflow so every change is traceable, reviewed, and tested.
 
 ## Workflow Overview
 
